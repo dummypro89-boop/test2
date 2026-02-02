@@ -1,14 +1,75 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Pilates Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Classic Vibe -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script type="module" src="main.js"></script>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+    <header>
+        <div class="logo">Pilates Studio</div>
+        <nav>
+            <ul>
+                <li><a href="#reservation">예약</a></li>
+                <li><a href="#condition">컨디션 체크</a></li>
+                <li><a href="#director">원장 소개</a></li>
+                <li><a href="#classes">수업</a></li>
+                <li><a href="#diet">다이어트</a></li>
+                <li><a href="#qa">Q&A</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Find Your Balance</h1>
+                <p>클래식한 분위기 속에서 찾는 진정한 나만의 아름다움</p>
+            </div>
+        </section>
+
+        <!-- 1. Reservation Status (Main Priority) -->
+        <section id="reservation" class="container">
+            <reservation-widget></reservation-widget>
+        </section>
+
+        <!-- 2. Today's Condition -->
+        <section id="condition" class="container">
+            <condition-tracker></condition-tracker>
+        </section>
+
+        <!-- 3. Director Intro -->
+        <section id="director" class="container">
+            <director-intro></director-intro>
+        </section>
+
+        <!-- 4. Class List -->
+        <section id="classes" class="container">
+            <class-list></class-list>
+        </section>
+
+        <!-- 5. Diet Info -->
+        <section id="diet" class="container">
+            <diet-info></diet-info>
+        </section>
+
+        <!-- 6. Q&A -->
+        <section id="qa" class="container">
+            <qa-section></qa-section>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pilates Studio. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
